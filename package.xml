@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>eas_5022241067</name>
+  <version>0.1.0</version>
+  <description>EAS Sistem Robot Otonom - Robot Patroli Otonom TurtleBot3</description>
+  <maintainer email="nasrul@todo.todo">Nasrul</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>message_generation</build_depend>
+  <exec_depend>message_runtime</exec_depend>
+
+  <depend>rospy</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>actionlib</depend>
+  <depend>move_base_msgs</depend>
+  <depend>tf</depend>
+</package>
