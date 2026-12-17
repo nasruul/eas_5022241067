@@ -4,8 +4,8 @@
 - **NRP:** 5022241067
 - **Mata Kuliah:** Sistem Robot Otonom (Gasal 2026/2027)
 - **Dosen:** Ardiar Diandra Putra Suharsono S.T., M.T.
-- **Video Demo:** [Tautan YouTube](LINK_YOUTUBE_KAMU)
-- **Berkas Rosbag (`mapping.bag` & `mission.bag`):** [Tautan Google Drive](LINK_GOOGLE_DRIVE_ROSBAG)
+- **Video Demo:** [Tautan YouTube](https://youtu.be/3YuUJ6PZT1M)
+- **Berkas Rosbag (`mapping.bag` & `mission.bag`):** [Tautan Google Drive](https://drive.google.com/drive/folders/1nraZBnRKYcVEpxxiZu7R6d0aZOGH7UU4?usp=drive_link)
 
 ## Lingkungan Kerja
 - **OS:** Ubuntu 20.04 LTS (WSL2)
