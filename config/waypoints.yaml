@@ -1,0 +1,21 @@
+waypoints:
+  - name: "Ruang Kanan Atas"
+    x: 5.46
+    y: 0.41
+    yaw: 0.0
+  - name: "Ruang Kanan Bawah"
+    x: 4.90
+    y: -5.10
+    yaw: 0.0
+  - name: "Ruang Kiri Atas"
+    x: -6.10
+    y: 2.00
+    yaw: 0.0
+  - name: "Ruang Kiri Bawah"
+    x: -6.52
+    y: -2.20
+    yaw: 0.0
+  - name: "Titik Awal (Home)"
+    x: -3.00
+    y: 1.09
+    yaw: 0.05
